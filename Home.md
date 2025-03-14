@@ -7,3 +7,7 @@ A proposta é criar uma aplicação simples, que sirva como uma validação inic
 As páginas desta wiki fornecem dicas e orientações para a construção do projeto. Contribuições e colaborações são bem-vindas.
 
 Para mais informações, acesse o menu lateral.
+
+## Página das Notas
+![Página das Notas](https://github.com/jonasbfranco/notes/blob/main/img/Home-Notes.png)
+
