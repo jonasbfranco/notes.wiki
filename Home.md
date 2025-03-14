@@ -1,5 +1,9 @@
 # Projeto Notes 
 
-O objetivo deste projeto é ser um guia de como iniciar um projeto Next.js com o proposito de criar uma aplicação simples e básica, mas que sirva de validação inicial para um estudo aprofundado.
+Este projeto tem como objetivo ser um guia para iniciar um projeto FullStack utilizando Node.js e Next.js.
 
-As páginas nesta wiki vão conter dicas de como construir este projeto. Contribuição e colaborações serão bem-vindas. Acesse o menu lateral para mais informações.
+A proposta é criar uma aplicação simples, que sirva como uma validação inicial para quem deseja se aprofundar no estudo dessas tecnologias.
+
+As páginas desta wiki fornecem dicas e orientações para a construção do projeto. Contribuições e colaborações são bem-vindas.
+
+Para mais informações, acesse o menu lateral.
