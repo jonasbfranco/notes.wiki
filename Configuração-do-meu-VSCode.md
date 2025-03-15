@@ -2,19 +2,22 @@
 
 ### As extensões mais importantes são:
 
-1. Prisma [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
-2. Tailwind CSS IntelliSense [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
-3. PostCSS Language Support [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=csstools.postcss)
-4. REST Client [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-5. DotENV [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv)
+1. Prisma [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
+2. Tailwind CSS IntelliSense [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+3. PostCSS Language Support [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=csstools.postcss)
+4. REST Client [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+5. DotENV [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv)
+
+
 
 
 ### As extensões de Tema e Icone:
 
-1. One Dark Pro [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.material-theme)
-2. Material Icon Theme [baixe clicando aqui](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+1. One Dark Pro [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.material-theme)
+2. Material Icon Theme [baixe clicando aqui!](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 
 ##### Obs: Eu uso o tema One Dark Pro Flat
+
 
 
 
@@ -23,14 +26,23 @@
 <div align="">
 <img src="https://github.com/jonasbfranco/notes/blob/main/img/1.png" width="380" height="" />
 <img src="https://github.com/jonasbfranco/notes/blob/main/img/2.png" width="380" height="" />
-<img src="https://github.com/jonasbfranco/notes/blob/main/img/3.png" width="340" height="" />
-<img src="https://github.com/jonasbfranco/notes/blob/main/img/4.png" width="340" height="" />
-<img src="https://github.com/jonasbfranco/notes/blob/main/img/5.png" width="340" height="" />
+<img src="https://github.com/jonasbfranco/notes/blob/main/img/3.png" width="380" height="" />
+<img src="https://github.com/jonasbfranco/notes/blob/main/img/4.png" width="380" height="" />
+<img src="https://github.com/jonasbfranco/notes/blob/main/img/5.png" width="380" height="" />
 </div>
+
+
+
+
+### Uso a fonte FiraCode Nerd Font
+[Baixe a fonte clicando aqui!](https://github.com/ryanoasis/nerd-fonts/releases/download/v3.3.0/FiraCode.zip)
+
+
 
 
 ### Minhas configurações:
 
+```json
 {
     //---------- Aplica linhas verticais para lembrar de quebrar a linha em códigos muito grandes
     "editor.rulers": [
@@ -143,3 +155,5 @@
     "files.autoSave": "afterDelay",
     "editor.minimap.enabled": false,
 }
+```
+
