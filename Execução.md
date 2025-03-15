@@ -21,7 +21,7 @@ Observação: quando executar pela primeira vez, após baixar o projeto, execute
 
 # Banco de dados
 
-Executando o Prisma Studio no terminal e abrir no navegador, através do enedereço http://localhost:5555:
+Executando o Prisma Studio no terminal e abrir no navegador, através do enedereço http://localhost:5555
 
 ```shell
 npx prisma studio
