@@ -2,6 +2,6 @@
 
 ## Deploy
 1. Para quem não possui, criar uma conta na [vercel](https://vercel.com/), recomendo usar sua conta do [github](https://github.com/) assim já fica tudo integrado, facilitando o deploy.
-2. 
+2. [video explicando](https://youtube.com.br/@pyflet).
 3. 
 
