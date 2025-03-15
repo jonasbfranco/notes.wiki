@@ -1,6 +1,11 @@
 ## Instalação do Nodejs
 
-## Instalação do Doker
+* Windows
+* MacOs
+* Linux
+
+## Instalação do Docker
+
 
 ## Criando container do postgres
 
