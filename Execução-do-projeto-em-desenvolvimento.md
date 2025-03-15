@@ -1,22 +1,22 @@
 # Projeto
 
+Observação: quando executar pela primeira vez, após baixar o projeto, execute o comando:
+
+```shell
+ npm install
+```
+
 Execução em modo de desenvolvimento:
 
 ```shell
 npm run dev
 ```
 
-Crie o arquivo .evn com as variáveis de ambiente para o banco de dados:
+verifique o arquivo .env, se está com as variáveis de ambiente configuradas, para o banco de dados e para a porta do servidor:
 
 ```env
 DATABASE_URL=postgresql://...
 PORT=3333
-```
-
-Observação: quando executar pela primeira vez, após baixar o projeto, execute o comando:
-
-```shell
- npm install
 ```
 
 # Banco de dados
