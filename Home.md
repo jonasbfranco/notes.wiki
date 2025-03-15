@@ -9,5 +9,5 @@ As páginas desta wiki fornecem dicas e orientações para a construção do pro
 Para mais informações, acesse o menu lateral.
 
 ## Projeto Final
-![Página das Notas](https://github.com/jonasbfranco/notes/blob/main/img/Home-Notes.png)
+![Página das Notas](https://github.com/jonasbfranco/notes/blob/main/img/Home-Notes-Black.png)
 
