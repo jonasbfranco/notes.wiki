@@ -3,7 +3,7 @@
   * [Nodejs](https://github.com/jonasbfranco/notes/wiki/Nodejs)
   * [Docker](https://github.com/jonasbfranco/notes/wiki/Docker)
   * [Container do BD Postgres](https://github.com/jonasbfranco/notes/wiki/Criando-Container-do-Banco-de-Dados-Postgres)
-  * [Bonus: Meu VSCode](https://github.com/jonasbfranco/notes/wiki/Docker)
+  * [Bonus: Meu VSCode](https://github.com/jonasbfranco/notes/wiki/Configura%C3%A7%C3%A3o-do-meu-VSCode)
 * [Comandos para backend](https://github.com/jonasbfranco/notes/wiki/Comandos-para-Backend)
 * [Comandos para frontend](https://github.com/jonasbfranco/notes/wiki/Comandos-para-Frontend)
 * [Execução do projeto em desenvolvimento](https://github.com/jonasbfranco/notes/wiki/Execu%C3%A7%C3%A3o-do-projeto-em-desenvolvimento)
