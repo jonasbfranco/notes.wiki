@@ -2,7 +2,7 @@
 * [Configuração do ambiente]()
   * [Nodejs](https://github.com/jonasbfranco/notes/wiki/Nodejs)
   * [Docker](https://github.com/jonasbfranco/notes/wiki/Docker)
-  * [Container do BD Postgres](https://github.com/jonasbfranco/notes/wiki/Docker)
+  * [Container do BD Postgres](https://github.com/jonasbfranco/notes/wiki/Criando-Container-do-Banco-de-Dados-Postgres)
   * [Bonus: Meu VSCode](https://github.com/jonasbfranco/notes/wiki/Docker)
 * [Comandos para backend](https://github.com/jonasbfranco/notes/wiki/Comandos-para-Backend)
 * [Comandos para frontend](https://github.com/jonasbfranco/notes/wiki/Comandos-para-Frontend)
