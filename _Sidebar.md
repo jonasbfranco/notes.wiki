@@ -1,5 +1,5 @@
 * [Home](https://github.com/jonasbfranco/notes/wiki)
-* [Configuração do ambiente](https://github.com/jonasbfranco/notes/wiki/Configura%C3%A7%C3%A3o-inicial)
+* [Configuração do ambiente]()
   * [Nodejs](https://github.com/jonasbfranco/notes/wiki/Nodejs)
   * [Docker](https://github.com/jonasbfranco/notes/wiki/Docker)
   * [Container do BD Postgres](https://github.com/jonasbfranco/notes/wiki/Docker)
