@@ -1,5 +1,6 @@
 * [Home](https://github.com/jonasbfranco/notes/wiki)
 * [Configuração do ambiente]()
+  * [WSL](https://github.com/jonasbfranco/notes/wiki/WSL)
   * [Nodejs](https://github.com/jonasbfranco/notes/wiki/Nodejs)
   * [Docker](https://github.com/jonasbfranco/notes/wiki/Docker)
   * [Container do BD Postgres](https://github.com/jonasbfranco/notes/wiki/Criando-Container-do-Banco-de-Dados-Postgres)
