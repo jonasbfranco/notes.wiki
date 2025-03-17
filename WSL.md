@@ -27,3 +27,9 @@ wsl --install -d Ubuntu-22.04
 
 #### Site com as instruções
 [clique aqui...](https://learn.microsoft.com/pt-br/windows/wsl/install)
+
+
+* [Video explicativo](https://www.youtube.com/live/scONPtH7fQ4?si=_8teDjnIwbKSAavy)
+
+[![video explicativo](https://img.youtube.com/vi/scONPtH7fQ4/0.jpg)](https://www.youtube.com/live/scONPtH7fQ4?si=_8teDjnIwbKSAavy)
+
