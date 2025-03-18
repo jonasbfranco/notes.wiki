@@ -22,7 +22,7 @@
 
 # Linux
 * Instalar pelo script disponível no site [https://nodejs.org/pt](https://nodejs.org/en/download), para sua distribuição.
-* Por este link acima você vai instalar o NVM (Node Version Manager), mas já deixei o script abaixo para facilitar sua vida 😃.
+* Por este link acima você vai instalar o NVM (Node Version Manager), mas já deixei o script abaixo para facilitar sua vida 😃✌🏼🚀.
 
 ```shell
 # Download and install nvm:
