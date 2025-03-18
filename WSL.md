@@ -13,13 +13,17 @@ Você deve estar executando o Windows 10 versão 2004 e superior (Build 19041 e 
 wsl --list --online
 ```
 
+#### Listar as distros instaladas
+```shell
+wsl --list --verbose
+```
 
 #### Instalar uma distribuição
 ```shell
 wsl --install -d <DistroName>
 ```
 
-#### Instalando o Ubuntu 20.04
+#### Instalando o Ubuntu 22.04
 ```shell
 wsl --install -d Ubuntu-22.04
 ```
