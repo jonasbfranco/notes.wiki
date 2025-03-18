@@ -1,6 +1,6 @@
 # Instalação do Nodejs
 
-## Windows
+# Windows
 
 * [Baixar o executável no site https://nodejs.org/pt](https://nodejs.org/pt).
 * [Link do executável do node versão 22.14.0](https://nodejs.org/dist/v22.14.0/node-v22.14.0-arm64.msi)
@@ -11,15 +11,40 @@
 [![video explicativo](https://img.youtube.com/vi/scONPtH7fQ4/0.jpg)](https://www.youtube.com/live/scONPtH7fQ4?si=_8teDjnIwbKSAavy)
 
 
-## MacOs
+
+# MacOs
 
 * Baixar o pacote no site [https://nodejs.org/pt](https://nodejs.org/pt).
 
 [video explicativo](https://youtube.com.br/@pyflet)
 
-## Linux
-* Instalar pelo script disponível no site [https://nodejs.org/pt](https://nodejs.org/pt), para sua distribuição.
 
-[video explicativo](https://youtube.com.br/@pyflet)
 
+# Linux
+* Instalar pelo script disponível no site [https://nodejs.org/pt](https://nodejs.org/en/download), para sua distribuição.
+* Por este link acima você vai instalar o NVM (Node Version Manager), mas já deixei o script abaixo para facilitar sua vida 😃.
+
+```shell
+# Download and install nvm:
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
+
+# in lieu of restarting the shell
+\. "$HOME/.nvm/nvm.sh"
+
+# Download and install Node.js:
+nvm install 22
+
+# Verify the Node.js version:
+node -v # Should print "v22.14.0".
+nvm current # Should print "v22.14.0".
+
+# Verify npm version:
+npm -v # Should print "10.9.2".
+
+```
+
+
+* [video explicativo](https://www.youtube.com/live/L0o5P4ON9Fc?si=sh9XqU8ZUACp1fIV)
+
+[![video explicativo](https://img.youtube.com/vi/L0o5P4ON9Fc/0.jpg)](https://www.youtube.com/live/L0o5P4ON9Fc?si=sh9XqU8ZUACp1fIV)
 
