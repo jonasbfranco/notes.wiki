@@ -33,3 +33,7 @@ wsl --install -d Ubuntu-22.04
 
 [![video explicativo](https://img.youtube.com/vi/scONPtH7fQ4/0.jpg)](https://www.youtube.com/live/scONPtH7fQ4?si=_8teDjnIwbKSAavy)
 
+
+<div align="">
+<img src="https://github.com/jonasbfranco/notes/blob/main/img/instalacao-wsl.png" width="700" height="" />
+</div>
