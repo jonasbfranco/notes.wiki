@@ -2,9 +2,9 @@
 
 # Windows
 
-* [Baixar o executável no site https://nodejs.org/pt](https://nodejs.org/pt).
+* [Baixar o executável no site https://nodejs.org/pt](https://nodejs.org/pt)
 * [Link do executável do node versão 22.14.0](https://nodejs.org/dist/v22.14.0/node-v22.14.0-arm64.msi)
-* [Link do executavél do nvm](https://github.com/coreybutler/nvm-windows/releases/download/1.2.2/nvm-setup.exe)
+* [Link do executável do nvm](https://github.com/coreybutler/nvm-windows/releases/download/1.2.2/nvm-setup.exe)
 * [Github do projeto NVM](https://github.com/coreybutler/nvm-windows)
 * [Video explicativo](https://www.youtube.com/live/scONPtH7fQ4?si=_8teDjnIwbKSAavy)
 
@@ -14,7 +14,21 @@
 
 # MacOs
 
-* Baixar o pacote no site [https://nodejs.org/pt](https://nodejs.org/pt).
+* [Baixar o pacote no site https://nodejs.org/en](https://nodejs.org/dist/v22.14.0/node-v22.14.0.pkg)
+* [Github do projeto NVM]()
+
+#### Comando para instalar o NVM
+```shell
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
+```
+
+#### Inserir xxxxx no ~/.bashrc, ~/.bash_profile, ~/.zshrc, ou ~/.profile
+```shell
+
+```
+
+
+
 
 [video explicativo](https://youtube.com.br/@pyflet)
 
