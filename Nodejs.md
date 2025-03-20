@@ -28,6 +28,11 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
 ```
 
+#### Comandos NVM
+1. nvm ls-remote - [ lista todas as versões do node disponíveis ]
+2. nvm install node - [ instala a última versão lts do node ]
+3. nvm install 20.19.0 - [ instala uma versão especifica do node, neste exemplo a versão 20.19.0 ]
+
 
 * [video explicativo](https://www.youtube.com/watch?v=MjmP3i5TIQQ)
 
