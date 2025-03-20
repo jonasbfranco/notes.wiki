@@ -29,9 +29,10 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 ```
 
 
+* [video explicativo](https://www.youtube.com/watch?v=MjmP3i5TIQQ)
 
+[![video explicativo](https://img.youtube.com/vi/MjmP3i5TIQQ/0.jpg)](https://www.youtube.com/watch?v=MjmP3i5TIQQ)
 
-[video explicativo](https://youtube.com.br/@pyflet)
 
 
 
