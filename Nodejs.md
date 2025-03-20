@@ -34,6 +34,18 @@ export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || pr
 [![video explicativo](https://img.youtube.com/vi/MjmP3i5TIQQ/0.jpg)](https://www.youtube.com/watch?v=MjmP3i5TIQQ)
 
 
+### Caso encontre o problema na instalação do NVM como eu:
+1. Comando de terminal pronto: xcode-select --install
+2. Abra Configurações > Geral > Atualização de Software
+3. Execute o comando, siga o prompt para instalar e ele aparecerá durante o download
+
+![](https://github.com/jonasbfranco/notes/blob/main/img/Update-Xcode.png)
+
+1. Inicie a atualização na Atualização de Software
+2. Espere finalizar a instalação
+
+![](https://github.com/jonasbfranco/notes/blob/main/img/Update-End.png)
+
 
 
 # Linux
