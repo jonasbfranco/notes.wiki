@@ -1,5 +1,8 @@
 # Instalação do Docker
 
+## Site do Docker - [https://www.docker.com/](https://www.docker.com/)
+## Página de instalação do docker engine - [https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)
+
 ## Windows
 
 * [Baixar Docker Desktop para Windows Intel ou AMD](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module&_gl=1*1q7ekk*_gcl_au*MTA2NTY1MzU1My4xNzQyNTA4OTc4*_ga*MTM2ODAxNzMzMy4xNzQyNTA4OTgy*_ga_XJWPQMJYHQ*MTc0MjUwODk4MS4xLjEuMTc0MjUwOTM0MS42MC4wLjA.)
