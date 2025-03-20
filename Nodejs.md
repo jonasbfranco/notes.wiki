@@ -22,9 +22,10 @@
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
 ```
 
-#### Inserir xxxxx no ~/.bashrc, ~/.bash_profile, ~/.zshrc, ou ~/.profile
+#### Copiar o comando abaixo para o arquivo de configuração do seu terminal ( ~/.bashrc, ~/.bash_profile, ~/.zshrc, ou ~/.profile )
 ```shell
-
+export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
 ```
 
 
