@@ -2,7 +2,7 @@
 
 ### Site do Docker - [https://www.docker.com/](https://www.docker.com/)
 ### Página de instalação do docker engine - [https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)
-
+### Linux Pós Install - [Página de comandos para o pós install](https://docs.docker.com/engine/install/linux-postinstall/)
 <br>
 
 ## Windows
