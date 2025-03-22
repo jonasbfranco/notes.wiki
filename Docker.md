@@ -5,6 +5,10 @@
 ### Linux Pós Install - [Página de comandos para o pós install](https://docs.docker.com/engine/install/linux-postinstall/)
 <br>
 
+### Table Plus - [Baixxar Table Plus](https://tableplus.com/download)
+<br>
+
+
 ## Windows
 
 * [Baixar Docker Desktop para Windows Intel ou AMD](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module&_gl=1*1q7ekk*_gcl_au*MTA2NTY1MzU1My4xNzQyNTA4OTc4*_ga*MTM2ODAxNzMzMy4xNzQyNTA4OTgy*_ga_XJWPQMJYHQ*MTc0MjUwODk4MS4xLjEuMTc0MjUwOTM0MS42MC4wLjA.)
