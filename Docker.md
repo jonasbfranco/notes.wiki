@@ -5,7 +5,7 @@
 ### Linux Pós Install - [Página de comandos para o pós install](https://docs.docker.com/engine/install/linux-postinstall/)
 <br>
 
-### Table Plus - [Baixxar Table Plus](https://tableplus.com/download)
+### Table Plus - [Baixar Table Plus](https://tableplus.com/download)
 <br>
 
 
