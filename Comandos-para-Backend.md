@@ -2,7 +2,7 @@
 
 ## Backend
 
-- Comando para iniciar o projeto, este comando cria o arquivo package.json com as informações iniciais do projeto backend.
+#### Comando para iniciar o projeto, este comando cria o arquivo package.json com as informações iniciais do projeto backend.
 
 ```shell
 npm init -y
@@ -16,7 +16,7 @@ npx prisma studio
 
 
 
-index.js
+### index.js
 
 ```javascript
 const express = require("express");
@@ -26,10 +26,13 @@ const app = express();
 
 app.use(express.json());
 
+
+// teste servidor no ar!
 app.get("/ping", (req, res) => {
     res.send("pong");
 });
 
+// exibir todas as notas
 app.get("/annotations", async (req, res) => {
     try {
         const annotationsList = await prisma.annotations.findMany();
@@ -39,6 +42,7 @@ app.get("/annotations", async (req, res) => {
     }
 });
 
+// criar nota
 app.post("/annotations", async (req, res) => {
     // console.log(req.body);
 
@@ -60,6 +64,8 @@ app.post("/annotations", async (req, res) => {
     return res.json(annotationsCreated);
 });
 
+
+// deletar nota
 app.delete("/annotations/:id", async (req, res) => {
     // console.log(req.params.id);
     const { id } = req.params;
@@ -78,7 +84,105 @@ app.delete("/annotations/:id", async (req, res) => {
 });
 
 
+// editar nota
+app.put("/annotations/:id", async (req, res) => {
+    //console.log(req.params.id);
+    //console.log(req.body);
+    const { id } = req.params;
+    const { notes } = req.body;
 
+    try {
+        const annotation = await prisma.annotations.findUnique({
+            where: {
+                id: parseInt(id),
+            },
+        });
+        //console.log(annotation);
+
+        if (!annotation) {
+            return res.status(404).json({ error: "Anotação não encontrada"});
+        };
+
+        if (notes) {
+            const updateAnnotation = await prisma.annotations.update({
+                where: {
+                    id: parseInt(id),
+                },
+                data: {
+                    notes,
+                },
+            });
+            res.status(200).json(updateAnnotation);
+        };
+
+    } catch (error) {
+        res.status(404).json({ error: "Erro ao exibir a anotação" }); 
+    }
+});
+
+
+
+app.get("/priorities", async (req, res) => {
+    //console.log(req.query);
+    const { priority } = req.query
+    //console.log(priority);
+
+    const priorityFilter = 
+        priority === "true" ? true : priority === "false" ? false : undefined;
+    //console.log(priorityFilter);
+
+    if (priorityFilter === undefined) {
+        return res
+            .status(404)
+            .json({ error: "Necessário informar se a prioridade é true ou false!"})
+    };
+
+    try {
+        const priorityNotes = await prisma.annotations.findMany({
+            where: {
+                priority: priorityFilter,
+            },
+        });
+        res.json(priorityNotes);
+    } catch (error) {
+        res.status(404).json({ error: "Erro ao buscar as notas!"})
+    }
+
+});
+
+
+
+app.put("/priorities/:id", async (req, res) => {
+    const { id } = req.params;
+
+    try {
+       const annotation = await prisma.annotations.findUnique({
+            where: {
+                id: parseInt(id),
+            },
+        });
+        
+        //console.log(annotation);
+
+        if (!annotation) {
+            return res.status(404).json({ error: "Anotação não encontrada"});
+        };
+
+        const updateAnnotation = await prisma.annotations.update({
+            where: {
+                id: parseInt(id),
+            },
+            data: {
+                priority:!annotation.priority,
+            },
+        });
+
+        res.json(updateAnnotation);
+
+    } catch (error) {
+       res.status(404).json({ error: "Erro ao atualizar a prioridade da nota!"}); 
+    }
+});
 
 
 // Porta configurada para o servidor
@@ -103,3 +207,79 @@ const close = () => {
 process.on("SIGINT", close);
 
 ```
+
+
+
+
+
+
+
+
+
+### config/prisma.js
+
+```javascript
+const { PrismaClient } = require("@prisma/client");
+
+let prisma;
+
+if (process.env.NODE_ENV === "production") {
+    prisma = new PrismaClient();
+} else {
+    if (!global.prisma) {
+        global.prisma = new PrismaClient();
+    }
+    prisma = global.prisma;
+}
+
+module.exports = prisma;
+
+```
+
+
+
+
+
+
+
+
+### prisma/schema.prisma
+
+```javascript
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Annotations {
+  id        Int      @id @default(autoincrement())
+  title     String
+  notes     String
+  priority  Boolean
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("annotations")
+}
+
+```
+
+
+
+
+
+
+### .env
+
+```dotenv
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/notes-yt?schema=public"
+
+PORT=3333
+```
+
+
+
